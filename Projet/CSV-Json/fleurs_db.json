@@ -1,0 +1,182 @@
+[
+  {
+    "Couleur": "Rouge",
+    "Description": "Parfumée et symbolise l'amour",
+    "Prix": 3.4,
+    "Nom": "Rose"
+  },
+  {
+    "Couleur": "Jaune",
+    "Description": "Printanière et élégante",
+    "Prix": 2.5,
+    "Nom": "Tulipe"
+  },
+  {
+    "Couleur": "Blanc",
+    "Description": "Parfum envoûtant",
+    "Prix": 4.1,
+    "Nom": "Lys"
+  },
+  {
+    "Couleur": "Violet",
+    "Description": "Exotique et élégante",
+    "Prix": 6.8,
+    "Nom": "Orchidée"
+  },
+  {
+    "Couleur": "Orange",
+    "Description": "Grande fleur colorée",
+    "Prix": 2.7,
+    "Nom": "Gerbera"
+  },
+  {
+    "Couleur": "Rose",
+    "Description": "Floraison abondante",
+    "Prix": 6.1,
+    "Nom": "Pivoine"
+  },
+  {
+    "Couleur": "Blanc",
+    "Description": "Symbole de l’innocence",
+    "Prix": 1.6,
+    "Nom": "Marguerite"
+  },
+  {
+    "Couleur": "Bleu",
+    "Description": "Change de couleur selon le sol",
+    "Prix": 5.2,
+    "Nom": "Hortensia"
+  },
+  {
+    "Couleur": "Jaune",
+    "Description": "Résistante et automnale",
+    "Prix": 3.1,
+    "Nom": "Chrysanthème"
+  },
+  {
+    "Couleur": "Jaune",
+    "Description": "Annonciatrice du printemps",
+    "Prix": 2.0,
+    "Nom": "Jonquille"
+  },
+  {
+    "Couleur": "Rouge",
+    "Description": "Fleurs aux formes variées",
+    "Prix": 4.4,
+    "Nom": "Dahlia"
+  },
+  {
+    "Couleur": "Rose",
+    "Description": "Fleur d'hiver",
+    "Prix": 5.5,
+    "Nom": "Camélia"
+  },
+  {
+    "Couleur": "Bleu",
+    "Description": "Symbole du souvenir",
+    "Prix": 2.3,
+    "Nom": "Bleuet"
+  },
+  {
+    "Couleur": "Rouge",
+    "Description": "Délicate et printanière",
+    "Prix": 3.3,
+    "Nom": "Anémone"
+  },
+  {
+    "Couleur": "Blanc",
+    "Description": "Parfum intense",
+    "Prix": 2.9,
+    "Nom": "Freesia"
+  },
+  {
+    "Couleur": "Rose",
+    "Description": "Fleurs en épi",
+    "Prix": 3.6,
+    "Nom": "Glaïeul"
+  },
+  {
+    "Couleur": "Jaune",
+    "Description": "Nombreux pétales délicats",
+    "Prix": 4.0,
+    "Nom": "Renoncule"
+  },
+  {
+    "Couleur": "Violet",
+    "Description": "Parfum apaisant",
+    "Prix": 2.5,
+    "Nom": "Lavande"
+  },
+  {
+    "Couleur": "Bleu",
+    "Description": "Parfum puissant",
+    "Prix": 4.8,
+    "Nom": "Jacinthe"
+  },
+  {
+    "Couleur": "Orange",
+    "Description": "Vive et résistante",
+    "Prix": 2.6,
+    "Nom": "Zinnia"
+  },
+  {
+    "Couleur": "Blanc",
+    "Description": "Petites clochettes parfumées",
+    "Prix": 3.7,
+    "Nom": "Muguet"
+  },
+  {
+    "Couleur": "Jaune",
+    "Description": "Symbole de soleil et de joie",
+    "Prix": 4.1,
+    "Nom": "Tournesol"
+  },
+  {
+    "Couleur": "Rose",
+    "Description": "Fleurs aériennes",
+    "Prix": 2.2,
+    "Nom": "Cosmos"
+  },
+  {
+    "Couleur": "Orange",
+    "Description": "Parfum doux et sucré",
+    "Prix": 3.0,
+    "Nom": "Giroflée"
+  },
+  {
+    "Couleur": "Violet",
+    "Description": "Petite fleur parfumée",
+    "Prix": 2.0,
+    "Nom": "Violette"
+  },
+  {
+    "Couleur": "Violet",
+    "Description": "Floraison automnale",
+    "Prix": 2.8,
+    "Nom": "Aster"
+  },
+  {
+    "Couleur": "Rose",
+    "Description": "Fleur en pot ou en massif",
+    "Prix": 3.9,
+    "Nom": "Bégonia"
+  },
+  {
+    "Couleur": "Orange",
+    "Description": "Comestible et décorative",
+    "Prix": 1.9,
+    "Nom": "Capucine"
+  },
+  {
+    "Couleur": "Rouge",
+    "Description": "Délicate et éphémère",
+    "Prix": 2.8,
+    "Nom": "Pavot"
+  },
+  {
+    "Couleur": "Rouge",
+    "Description": "Tropicale et décorative",
+    "Prix": 3.5,
+    "Nom": "Hibiscus"
+  }
+]

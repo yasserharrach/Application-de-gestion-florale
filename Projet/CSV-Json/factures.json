@@ -1,0 +1,48 @@
+[
+  {
+    "NumFacture": 1,
+    "Date": "2025-04-03T23:57:56.462117-04:00",
+    "Commande": {
+      "Id": 1,
+      "Client": {
+        "Adresse": "123 rue des Roses",
+        "Nom": "Yasser",
+        "Prenom": "Harrach",
+        "Email": "yasser@email.com",
+        "TypeUtilisateur": "Client"
+      },
+      "Vendeur": {
+        "NumEmploye": "EMP001",
+        "Nom": "Serine",
+        "Prenom": "Ait Djoudi Oufella",
+        "Email": "Serine@email.com",
+        "TypeUtilisateur": "Vendeur"
+      },
+      "Articles": [
+        {
+          "Fleurs": [
+            {
+              "Nom": "Rose",
+              "Couleur": "Rouge",
+              "Description": "Parfumée et symbolise l'amour",
+              "Prix": 3.4
+            },
+            {
+              "Nom": "Tulipe",
+              "Couleur": "Jaune",
+              "Description": "Printanière et élégante",
+              "Prix": 2.5
+            }
+          ],
+          "Message": "Joyeux anniversaire, maman !",
+          "Nom": "Bouquet personnalisé",
+          "Prix": 8.9
+        }
+      ],
+      "Statut": "Validée",
+      "MontantTotal": 8.9
+    },
+    "Montant": 8.9,
+    "MoyenPaiement": 1
+  }
+]
